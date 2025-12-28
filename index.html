@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Landing</title>
+  <style>
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background: linear-gradient(135deg,#335be1,#ff600a);
+  color: #fff;
+}
+
+header h1{
+  font-size: 1.5rem;
+}
+
+header nav a{
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+.hero{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  background: #fff;
+}
+
+.hero img{
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  margin: 1rem;
+}
+
+.hero .text{
+  max-width: 500px;
+  margin: 1rem;
+}
+
+.hero h2{
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #000000;
+}
+
+.hero p{
+  margin-bottom: 1.5rem;
+}
+
+.hero button{
+  background: #2575fc;
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover{
+  background: #1a5ed9;
+}
+
+.features{
+  background: #f0f4ff;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.features h2{
+  margin-bottom: 2rem;
+  color: #000000;
+}
+
+.cards{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 1.5rem;
+}
+
+.card{
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card img{
+  width: 60px;
+  margin-bottom: 1rem;
+}
+
+.highlight{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 4rem 2rem;
+  background: #fff;
+}
+
+.highlight img{
+  width: 400px;
+  border-radius: 10px;
+  margin: 1rem;
+}
+
+.highlight .info{
+  max-width: 500px;
+  margin: 1rem;
+}
+
+.highlight h2{
+  margin-bottom: 1rem;
+  color: #000000;
+}
+
+.cta{
+  text-align: center;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg,#2575fc,#6a11cb);
+  color: #fff;
+}
+
+.cta h2{
+  margin-bottom: 1rem;
+}
+
+.cta button{
+  background: #fff;
+  color: #2575fc;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta button:hover{
+  background: #f0f0f0;
+}
+
+footer{
+  text-align: center;
+  padding: 1.5rem;
+  background: #222;
+  color: #fff;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Laptop</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Buy</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="/1.jpeg" alt="Product">
+    <div class="text">
+      <h2>Gaming Laptop</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium repellat aliquid odit quo nisi nemo ab corporis provident vero excepturi!</p>
+      <button>Buy Now</button>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Why Choose Laptop?</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="/1.jpeg" alt="Speed">
+        <h3>Ultra Fast</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis ab iure nostrum est cumque.</p>
+      </div>
+      <div class="card">
+        <img src="/1.jpeg" alt="Durable">
+        <h3>Durable</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione sint dolorem repudiandae maxime blanditiis.</p>
+      </div>
+  </section>
+
+  <section class="highlight">
+    <img src="/1.jpeg" alt="Product Detail">
+    <div class="info">
+      <h2>Designed for Everyday Use</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti quos ab a alias hic cupiditate?</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to Buy?</h2>
+    <button>Order Now</button>
+  </section>
+
+</body>
+</html>
